@@ -9,7 +9,7 @@
 <br>
 
 <details open>
-    <summary align="center"><h2> 👋 Sobre mim </h2></summary>
+    <summary align="center"><h2> <img src="img/gif/about-me.gif" alt="" width="36"> Sobre mim </h2></summary>
     <p align="center"> Desenvolvedor Front-End e entusiasta de TI do Brasil, apaixonado por criar experiências digitais únicas. </p>
     <img align="right" alt="GIF" src="https://github.com/user-attachments/assets/f70db02b-887c-4c64-a827-5d8a9809ef03" width="35%" height="45%" style="border: 2px solid transparent; border-radius: 20px;"/>
     <h3> <img alt="GIF" src="https://github.com/user-attachments/assets/f9591a1c-d1b5-4de9-b69f-6f01f7e07fdf" width="25px" />  Um pouco mais de detalhe: </h3>
