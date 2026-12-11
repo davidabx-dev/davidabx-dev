@@ -1,0 +1,60 @@
+name: Generate Profile Stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/profile-stats.yml
+      - .github/scripts/profile_activity.py
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+
+      - name: Generate GitHub stats card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&theme=transparent&rank_icon=github&title_color=00FFC3&icon_color=00FFC3&text_color=DEDEDE&hide_border=true&custom_title=GitHub+Stats&show_icons=true
+          path: dist/stats.svg
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&theme=transparent&title_color=00FFC3&text_color=DEDEDE&hide_border=true&text_bold=true&layout=compact
+          path: dist/top-langs.svg
+          fail_on_error: true
+
+      - name: Generate recent activity graph
+        run: python3 .github/scripts/profile_activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+
+      - name: Publish profile statistics
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
+        with:
+          target_branch: profile-stats
+          keep_history: true
+          build_dir: dist
+          commit_message: Update profile statistics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

@@ -1,12 +1,17 @@
 name: Generate Pac-Man Game
 
 on:
-  schedule: # Run automatically every 24 hours
-    - cron: "0 */24 * * *"
-  workflow_dispatch: # Allows manual triggering
-  push: # Runs on every push to the main branch
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+  push:
     branches:
       - main
+
+# Snake also publishes to output.
+concurrency:
+  group: profile-animations-output
+  cancel-in-progress: false
 
 jobs:
   generate:
@@ -21,11 +26,17 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
 
-      # Push the generated SVG to the output branch
-      - name: Push pacman-contribution-graph.svg to the output branch
-        uses: crazy-max/ghaction-github-pages@v2.1.3
+      - name: Verify Pac-Man SVGs
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+
+      - name: Publish Pac-Man SVGs
+        uses: crazy-max/ghaction-github-pages@80cf0dddcbee30a0e5f9da6af0402c3aef8d1856 # v5.1.0
         with:
           target_branch: output
+          keep_history: true
           build_dir: dist
+          commit_message: Update Pac-Man contribution graphs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

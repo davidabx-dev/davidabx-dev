@@ -9,7 +9,7 @@
 <br>
 
 <details open>
-    <summary  align="center"><h2> <img src="https://camo.githubusercontent.com/e6733dc875a6a93407349aeb14b502a16750420d342e92c7d3f1f287fa4a828e/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f33662f37652f34652f33663765346566663763393665396665346238623462316666336637626462352e676966" data-canonical-src="https://i.pinimg.com/originals/3f/7e/4e/3f7e4eff7c96e9fe4b8b4b1ff3f7bdb5.gif" style="max-width: 100%; display: inline-block; margin-right:2px;" data-target="animated-image.originalImage" width="35.98px"> Sobre mim </h2></summary>
+    <summary align="center"><h2> 👋 Sobre mim </h2></summary>
     <p align="center"> Desenvolvedor Front-End e entusiasta de TI do Brasil, apaixonado por criar experiências digitais únicas. </p>
     <img align="right" alt="GIF" src="https://github.com/user-attachments/assets/f70db02b-887c-4c64-a827-5d8a9809ef03" width="35%" height="45%" style="border: 2px solid transparent; border-radius: 20px;"/>
     <h3> <img alt="GIF" src="https://github.com/user-attachments/assets/f9591a1c-d1b5-4de9-b69f-6f01f7e07fdf" width="25px" />  Um pouco mais de detalhe: </h3>
@@ -36,8 +36,8 @@
     <a href="https://flutter.dev/" target="_blank"> <img alt="tailwindcss" height="60px" src="img/tech/flutter.svg" /></a>
     <a href="https://ru.wikipedia.org/wiki/HTML" target="_blank"> <img alt="HTML" height="60px" src="img/tech/html5.svg" /></a>
     <a href="https://ru.wikipedia.org/wiki/CSS" target="_blank"> <img alt="CSS" height="60px" src="img/tech/css3.svg" /></a>
-    <a href="https://pt.wikipedia.org/wiki/JavaScript" target="_blank"> <img alt="Javascript" height="62px" src="https://techstack-generator.vercel.app/js-icon.svg" /></a>
-    <a href="https://www.typescriptlang.org/" target="_blank"> <img alt="Typerscript" height="62px" src="https://techstack-generator.vercel.app/ts-icon.svg" /></a>
+    <a href="https://pt.wikipedia.org/wiki/JavaScript" target="_blank"> <img alt="JavaScript" height="62px" src="img/tech/js-icon.svg" /></a>
+    <a href="https://www.typescriptlang.org/" target="_blank"> <img alt="TypeScript" height="62px" src="img/tech/ts-icon.svg" /></a>
     <a href="https://tailwindcss.com/" target="_blank"> <img alt="tailwindcss" height="60px" src="img/tech/tailwindcss.svg" /></a>
     <a href="https://vuejs.org/" target="_blank"> <img alt="vuejs" height="60px" src="img/tech/vuejs.svg" /></a>
     <a href="https://vite.dev/" target="_blank"> <img alt="vitejs" height="60px" src="img/tech/vite.svg" /></a>
@@ -82,7 +82,7 @@
 
   <h3>💾 Databases & Authorization</h3>
   <p>
-    <a href="https://www.mysql.com/" target="_blank"> <img alt="mysql" height ="42px" src="https://techstack-generator.vercel.app/mysql-icon.svg" /></a>
+    <a href="https://www.mysql.com/" target="_blank"> <img alt="MySQL" height="42px" src="img/tech/mysql.svg" /></a>
     <a href="https://www.rabbitmq.com/" target="_blank"> <img alt="RabbitMQ" height="52px" src="img/tech/rabbitmq.svg" /></a>
     <a href="https://n8n.io/" target="_blank"> <img alt="n8n" height ="52px" src="img/tech/n8n.svg" /></a>
   </p>
@@ -120,15 +120,15 @@
 <br>
 
 <details open>
-<summary align="center"><h2> <img alt="GIF" src="giphy.gif" width="25px"> Estatísticas de perfil </h2></summary>
+<summary align="center"><h2> <img alt="" src="img/gif/profile-stats.gif" width="25px"> Estatísticas de perfil </h2></summary>
   <div align="center">
-<img height="192px" alt="davidabx-dev's Top Languages GitHub" src="https://github-readme-stats.vercel.app/api/top-langs?username=davidabx-dev&theme=transparent&title_color=00FFC3&color=00FFC3&text_color=DEDEDE&hide_border=true&text_bold=true&layout=compact" width="41%" />
-      
-<img height="192px" src="https://github-readme-stats.vercel.app/api?username=davidabx-dev&theme=transparent&rank_icon=github&title_color=00FFC3&color=00FFC3&text_color=DEDEDE&hide_border=true&custom_title=GitHub⠀Stats&show_icons=true"/>
+<img height="192px" alt="Linguagens mais usadas no GitHub" src="https://raw.githubusercontent.com/davidabx-dev/davidabx-dev/profile-stats/top-langs.svg" width="41%" />
+
+<img height="192px" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/davidabx-dev/davidabx-dev/profile-stats/stats.svg" />
   </div>
 
   <div align="center">
-  <a href="https://github.com/davidabx-dev/davidabx-dev"><img alt="davidabx-dev's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=davidabx-dev&bg_color=00000000&title_color=00FFC3&color=00FFC3&line=00FFC3&point=DEDEDE&hide_border=true&custom_title=Contribution%20Graph" /></a>
+  <a href="https://github.com/davidabx-dev#contribution-activity"><img alt="Gráfico de contribuições dos últimos 31 dias" src="https://raw.githubusercontent.com/davidabx-dev/davidabx-dev/profile-stats/activity.svg" /></a>
   </div>
       
  <br>
