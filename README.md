@@ -98,7 +98,7 @@
     <a href="https://cloud.google.com/vertex-ai/" target="_blank"> <img alt="Verte AI" height ="62px" src="img/tech/vertexai.svg" /></a>
     <a href="https://www.docker.com/" target="_blank"> <img alt="Docker" height="62px" src="img/tech/docker.svg" /></a>
     <a href="https://git-scm.com/" target="_blank"> <img alt="git" height ="62px" src="img/tech/git.svg" /></a>
-    <a href="https://github.com/davidabx-dev" target="_blank"> <img alt="Github" height ="50px" src="img/tech/github.svg" /></a>
+    <a href="https://github.com/davidabx-dev" target="_blank"> <img alt="GitHub" width="62" height="62" src="img/tech/github.svg" /></a>
     <a href="https://github.com/features/actions/" target="_blank"> <img alt="githubactions" height ="62px" src="img/tech/githubactions.svg" /></a>
     <a href="https://github.com/features/codespaces/" target="_blank"> <img alt="githubcodespaces" height ="62px" src="img/tech/githubcodespaces.svg" /></a>
   </p>
