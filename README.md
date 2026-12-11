@@ -128,7 +128,7 @@
   </div>
 
   <div align="center">
-  <a href="https://github.com/davidabx-dev#contribution-activity"><img alt="Gráfico de contribuições dos últimos 31 dias" src="https://raw.githubusercontent.com/davidabx-dev/davidabx-dev/profile-stats/activity.svg" /></a>
+  <a href="https://github.com/davidabx-dev/davidabx-dev"><img alt="Gráfico de contribuições dos últimos 31 dias" src="https://raw.githubusercontent.com/davidabx-dev/davidabx-dev/profile-stats/activity.svg" /></a>
   </div>
       
  <br>
